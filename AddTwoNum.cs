@@ -18,8 +18,12 @@ namespace LeetCode
         public static void Main1()
         {
             AddTwoNum a = new AddTwoNum();
-            int b=a.sum(2, 7);
-            Console.WriteLine(b);
+            Console.WriteLine("Enter first number");
+            var d = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Enter second number");
+            var c = Convert.ToInt32(Console.ReadLine());
+            int b=a.sum(c, d);
+            Console.WriteLine($"Sum:{ b}");
         }
     }
 }
